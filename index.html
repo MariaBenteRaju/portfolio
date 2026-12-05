@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Maria Bente Raju | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">My<span>Portfolio.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro">Hello, I'm</p>
+        <h1>Maria Bente Raju<span class="accent">.</span></h1>
+        <h2>Software Engineering Student <span class="muted"> &amp; Aspiring Developer</span></h2>
+        <p class="hero-description">I enjoy turning ideas into useful digital experiences. I'm learning, building projects, and developing my skills one step at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="button secondary" href="cv.pdf" download>Download CV ↓</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:your.email@example.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="image-glow"></div>
+        <div class="profile-frame">
+          <!-- Replace images/profile.jpg with your own photo -->
+          <img src="c:\Users\User\Pictures\Profile.jpeg" alt="Portrait of Your Name" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="profile-placeholder"><span>YN</span><small>ADD YOUR PHOTO</small></div>
+        </div>
+        <div class="floating-card"><span class="card-icon">✦</span><div><strong>Always learning</strong><small>Growing every day</small></div></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / GET TO KNOW ME</p><h2>About <span class="accent">Me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-lead"><p class="large-copy">Curious mind. Creative thinker. <span class="accent">Future builder.</span></p></div>
+        <div class="about-text">
+          <p>I'm a software engineering student with an interest in web development and technology. I enjoy solving problems, learning new tools, and creating projects that make everyday tasks easier.</p>
+          <p>My current focus is strengthening my programming fundamentals and building practical experience with HTML, CSS, and JavaScript.</p>
+          <div class="quick-facts">
+            <div><strong>01</strong><span>Curious learner</span></div>
+            <div><strong>02</strong><span>Problem solver</span></div>
+            <div><strong>03</strong><span>Team player</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I CAN DO</p><h2>My <span class="accent">Skills</span></h2><p class="section-subtitle">Technologies and abilities I'm learning and practicing.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol">⌘</span><span class="skill-level">Learning</span></div><h3>HTML</h3><p>Building clear and semantic web page structures.</p><div class="skill-track"><span style="width:80%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol">✳</span><span class="skill-level">Learning</span></div><h3>CSS</h3><p>Creating responsive layouts and attractive interfaces.</p><div class="skill-track"><span style="width:70%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol">JS</span><span class="skill-level">Learning</span></div><h3>JavaScript</h3><p>Adding interactivity and dynamic behavior to websites.</p><div class="skill-track"><span style="width:55%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol">{} </span><span class="skill-level">Practicing</span></div><h3>Programming</h3><p>Developing logical thinking and problem-solving skills.</p><div class="skill-track"><span style="width:60%"></span></div></article>
+      </div>
+      <p class="note">Edit the skill names and progress indicators to reflect your actual abilities.</p>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">03 / MY BACKGROUND</p><h2>Education &amp; <span class="accent">Learning</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">2025 — PRESENT</div><div class="timeline-content"><h3>Bachelor's Degree in Software Engineering</h3><p class="institution">Daffodil International University</p><p>Studying programming, computer systems, databases, and software development.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">2021 — 2022</div><div class="timeline-content"><h3>Higher Secondary Certificate (HSC)</h3><p class="institution">Goverment Mohila College,Jessore</p><p>Group-Science, Passing year- 2023, Result- 4.50.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">2019 — 2020</div><div class="timeline-content"><h3>Secondary School Certificate (SSC)</h3><p class="institution">Jashore shikkha Board Govt.Model School & College</p><p>Group-Science, Passing year -2021, Result-5.00.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Featured <span class="accent">Projects</span></h2><p class="section-subtitle">A few examples of projects you can showcase. Replace these with your own work.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><div class="mini-window"><i></i><i></i><i></i><b>Guess the number</b><small>Try your luck!</small><em>?</em></div></div><div class="project-info"><p class="project-type">JAVASCRIPT · CSS · HTML</p><h3>Number Guessing Game</h3><p>A browser game where users try to guess a randomly generated number.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="project-link">c:\Users\User\Downloads\251-35-001 ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><div class="mini-dashboard"><small>YOUR DASHBOARD</small><div class="dash-line"></div><div class="dash-bars"><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><p class="project-type">HTML · CSS</p><h3>Personal Portfolio</h3><p>A responsive website presenting personal information, skills, education, and projects.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>Responsive</span></div><a href="#" class="project-link">Add project link ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><div class="code-art">&lt; / &gt;<small>BUILD · LEARN · REPEAT</small></div></div><div class="project-info"><p class="project-type">ADD YOUR CATEGORY</p><h3>Your Next Project</h3><p>Describe a project you completed, the problem it solves, and what you learned.</p><div class="tag-row"><span>Technology</span><span>Project</span></div><a href="#" class="project-link">Add project link ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section container extras-grid">
+      <div id="experience"><div class="section-heading"><p class="eyebrow">05 / BEYOND THE CLASSROOM</p><h2>Roles &amp; <span class="accent">Activities</span></h2></div><div class="simple-panel"><h3>Student / Team Member</h3><p class="institution">Academic and group projects</p><p>Collaborated with classmates, shared ideas, completed assigned tasks, and presented project work. Replace this with your actual responsibilities or leadership roles.</p></div></div>
+      <div id="certifications"><div class="section-heading"><p class="eyebrow">06 / KEEP GROWING</p><h2>Certifications &amp; <span class="accent">Achievements</span></h2></div><div class="simple-panel"><h3>Your Certification or Achievement</h3><p class="institution">Issuing organization · Year</p><p>Add relevant courses, certificates, awards, competitions, or academic achievements here. If you don't have any yet, you can add this section later.</p></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">07 / LET'S CONNECT</p><h2>Have a project<br>in <span class="accent">mind?</span></h2><p class="contact-copy">I'm always open to learning opportunities, collaboration, and interesting conversations.</p><a class="email-link" href="mailto:your.email@example.com">your.email@example.com ↗</a></div>
+        <form class="contact-form" id="contact-form">
+          <label for="visitor-name">Your name</label><input id="visitor-name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="visitor-email">Your email</label><input id="visitor-email" name="email" type="email" placeholder="Enter your email" required>
+          <label for="visitor-message">Message</label><textarea id="visitor-message" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea>
+          <button class="button primary" type="submit">Send Message <span>↗</span></button>
+          <p class="form-note" id="form-note">This form opens your email app to send the message.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="logo" href="#home">My<span>Portfolio.</span></a><p>Designed &amp; built with HTML, CSS and JavaScript.</p><a href="#home" class="back-top">Back to top ↑</a><small>© <span id="year"></span> Your Name. All rights reserved.</small></footer>
+</body>
+</html>
